@@ -1,0 +1,25 @@
+UserID,Name,Password,Role
+S001,Erin Zamora,1234,Student
+S002,Larry Powell,1234,Student
+S003,Brent Sanders,1234,Student
+S004,Jennifer Lee,1234,Student
+S005,Kerry Howard,1234,Student
+S006,Lori Jackson,1234,Student
+S007,Ashley Roberts,1234,Student
+S008,Brittany Juarez,1234,Student
+S009,Zachary Vasquez,1234,Student
+S010,Miss Amanda Jackson,1234,Student
+S011,Christopher Larson,1234,Student
+S012,Carrie Chapman,1234,Student
+S013,Thomas Ferguson,1234,Student
+S014,Oscar Braun,1234,Student
+S015,Laura Hernandez,1234,Student
+S016,Rachel Hardin,1234,Student
+S017,Sarah Davis,1234,Student
+S018,Jason Williams,1234,Student
+S019,Kara Thompson,1234,Student
+S020,David Walker,1234,Student
+A001,Jennifer Miller,admin123,Admin
+A002,Mrs. Lisa Burgess DVM,admin123,Admin
+A003,Holly Tanner,admin123,Admin
+S021,AAA,1234,Student

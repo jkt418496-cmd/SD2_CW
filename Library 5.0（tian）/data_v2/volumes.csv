@@ -1,0 +1,102 @@
+BookID,Title,Author,Rating,Quantity
+B101,1984,George Orwell,4.7,6
+B102,To Kill a Mockingbird,Harper Lee,3.6,10
+B103,The Great Gatsby,F. Scott Fitzgerald,4.6,1
+B104,Pride and Prejudice,Jane Austen,3.0,7
+B105,The Catcher in the Rye,J.D. Salinger,3.1,5
+B106,The Hobbit,J.R.R. Tolkien,4.7,8
+B107,Fahrenheit 451,Ray Bradbury,4.5,10
+B108,Animal Farm,George Orwell,3.9,5
+B109,Jane Eyre,Charlotte Bronte,4.8,6
+B110,Brave New World,Aldous Huxley,3.5,8
+B112,To Kill a Mockingbird,Harper Lee,4.8,4
+B113,The Great Gatsby,F. Scott Fitzgerald,3.3,3
+B114,Pride and Prejudice,Jane Austen,4.3,6
+B115,The Catcher in the Rye,J.D. Salinger,3.5,8
+B116,The Hobbit,J.R.R. Tolkien,4.0,5
+B117,Fahrenheit 451,Ray Bradbury,4.5,5
+B118,Animal Farm,George Orwell,4.9,3
+B119,Jane Eyre,Charlotte Bronte,3.5,6
+B120,Brave New World,Aldous Huxley,4.9,3
+B121,1984,George Orwell,4.2,7
+B122,To Kill a Mockingbird,Harper Lee,3.4,5
+B123,The Great Gatsby,F. Scott Fitzgerald,3.8,1
+B124,Pride and Prejudice,Jane Austen,3.8,4
+B125,The Catcher in the Rye,J.D. Salinger,3.5,8
+B126,The Hobbit,J.R.R. Tolkien,3.5,6
+B127,Fahrenheit 451,Ray Bradbury,3.7,8
+B128,Animal Farm,George Orwell,3.8,2
+B129,Jane Eyre,Charlotte Bronte,4.3,5
+B130,Brave New World,Aldous Huxley,4.1,3
+B131,1984,George Orwell,4.3,10
+B132,To Kill a Mockingbird,Harper Lee,4.4,7
+B133,The Great Gatsby,F. Scott Fitzgerald,3.7,10
+B134,Pride and Prejudice,Jane Austen,4.9,10
+B135,The Catcher in the Rye,J.D. Salinger,4.2,5
+B136,The Hobbit,J.R.R. Tolkien,4.5,9
+B137,Fahrenheit 451,Ray Bradbury,4.6,2
+B138,Animal Farm,George Orwell,3.6,10
+B139,Jane Eyre,Charlotte Bronte,4.9,6
+B140,Brave New World,Aldous Huxley,3.6,4
+B141,1984,George Orwell,3.5,4
+B142,To Kill a Mockingbird,Harper Lee,3.7,5
+B143,The Great Gatsby,F. Scott Fitzgerald,4.6,4
+B144,Pride and Prejudice,Jane Austen,3.4,8
+B145,The Catcher in the Rye,J.D. Salinger,3.1,8
+B146,The Hobbit,J.R.R. Tolkien,4.8,6
+B147,Fahrenheit 451,Ray Bradbury,4.1,1
+B148,Animal Farm,George Orwell,4.6,9
+B149,Jane Eyre,Charlotte Bronte,3.7,2
+B150,Brave New World,Aldous Huxley,3.0,8
+B151,1984,George Orwell,4.0,1
+B152,To Kill a Mockingbird,Harper Lee,3.9,6
+B153,The Great Gatsby,F. Scott Fitzgerald,3.6,10
+B154,Pride and Prejudice,Jane Austen,4.0,1
+B155,The Catcher in the Rye,J.D. Salinger,4.3,10
+B156,The Hobbit,J.R.R. Tolkien,4.9,6
+B157,Fahrenheit 451,Ray Bradbury,4.4,2
+B158,Animal Farm,George Orwell,4.6,3
+B159,Jane Eyre,Charlotte Bronte,4.4,2
+B160,Brave New World,Aldous Huxley,4.9,2
+B161,1984,George Orwell,4.6,1
+B162,To Kill a Mockingbird,Harper Lee,4.7,1
+B163,The Great Gatsby,F. Scott Fitzgerald,3.2,10
+B164,Pride and Prejudice,Jane Austen,3.7,9
+B165,The Catcher in the Rye,J.D. Salinger,3.4,7
+B166,The Hobbit,J.R.R. Tolkien,4.2,10
+B167,Fahrenheit 451,Ray Bradbury,4.6,5
+B168,Animal Farm,George Orwell,3.6,9
+B169,Jane Eyre,Charlotte Bronte,3.6,6
+B170,Brave New World,Aldous Huxley,3.1,2
+B171,1984,George Orwell,4.0,5
+B172,To Kill a Mockingbird,Harper Lee,4.9,9
+B173,The Great Gatsby,F. Scott Fitzgerald,4.0,9
+B174,Pride and Prejudice,Jane Austen,5.0,1
+B175,The Catcher in the Rye,J.D. Salinger,4.5,7
+B176,The Hobbit,J.R.R. Tolkien,3.7,10
+B177,Fahrenheit 451,Ray Bradbury,3.4,9
+B178,Animal Farm,George Orwell,3.9,5
+B179,Jane Eyre,Charlotte Bronte,3.8,2
+B180,Brave New World,Aldous Huxley,3.2,1
+B181,1984,George Orwell,3.1,4
+B182,To Kill a Mockingbird,Harper Lee,5.0,3
+B183,The Great Gatsby,F. Scott Fitzgerald,3.7,3
+B184,Pride and Prejudice,Jane Austen,4.4,6
+B185,The Catcher in the Rye,J.D. Salinger,4.4,1
+B186,The Hobbit,J.R.R. Tolkien,4.6,6
+B187,Fahrenheit 451,Ray Bradbury,3.3,3
+B188,Animal Farm,George Orwell,5.0,5
+B189,Jane Eyre,Charlotte Bronte,3.4,6
+B190,Brave New World,Aldous Huxley,3.6,8
+B191,1984,George Orwell,3.2,4
+B192,To Kill a Mockingbird,Harper Lee,4.5,9
+B193,The Great Gatsby,F. Scott Fitzgerald,3.1,9
+B194,Pride and Prejudice,Jane Austen,3.6,6
+B195,The Catcher in the Rye,J.D. Salinger,4.3,9
+B196,The Hobbit,J.R.R. Tolkien,3.2,6
+B197,Fahrenheit 451,Ray Bradbury,3.0,1
+B198,Animal Farm,George Orwell,4.7,4
+B199,Jane Eyre,Charlotte Bronte,4.5,8
+B200,Brave New World,Aldous Huxley,4.2,7
+B330,Java,python,4.0,5
+B001,cw-tian,tian,5.0,1
